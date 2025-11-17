@@ -1,1 +1,1 @@
-// TODO: 実装クラスをexport
+export { KifuPlayerServiceImpl } from './kifu-player-service-impl';
