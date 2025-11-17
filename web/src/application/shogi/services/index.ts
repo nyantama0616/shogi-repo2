@@ -1,1 +1,1 @@
-export { KifuPlayerServiceImpl } from './kifu-player-service-impl';
+export { KifuPlayerService } from './kifu-player-service-impl';
